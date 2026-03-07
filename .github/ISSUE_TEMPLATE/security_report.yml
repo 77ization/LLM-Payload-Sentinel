@@ -1,4 +1,4 @@
-name: Security Report (Public Intake)
+﻿name: Security Report (Public Intake)
 description: Public intake form for non-sensitive security concerns.
 title: "[Security]: "
 labels:
@@ -10,8 +10,8 @@ body:
       value: |
         Do not disclose exploit details in public issues.
         Preferred reporting:
-        - GitHub Security Advisory: https://github.com/dvadcatpatassistent-dev/LLM-Payload-Sentinel/security/advisories/new
-        - Email: dvadcatpatassistent@gmail.com
+        - GitHub Security Advisory: https://github.com/77ization/LLM-Payload-Sentinel/security/advisories/new
+        - Email: bond777ization@gmail.com
   - type: checkboxes
     id: disclosure_ack
     attributes:
@@ -59,3 +59,4 @@ body:
       label: Potential Impact
     validations:
       required: true
+

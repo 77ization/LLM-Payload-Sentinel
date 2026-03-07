@@ -1,10 +1,10 @@
-# LLM-Payload-Sentinel
+﻿# LLM-Payload-Sentinel
 
-[![Latest Release](https://img.shields.io/github/v/release/dvadcatpatassistent-dev/LLM-Payload-Sentinel?display_name=tag)](https://github.com/dvadcatpatassistent-dev/LLM-Payload-Sentinel/releases)
-[![MIT License](https://img.shields.io/github/license/dvadcatpatassistent-dev/LLM-Payload-Sentinel)](https://github.com/dvadcatpatassistent-dev/LLM-Payload-Sentinel/blob/main/LICENSE)
-[![Python](https://img.shields.io/badge/python-3.9%2B-blue)](https://github.com/dvadcatpatassistent-dev/LLM-Payload-Sentinel)
+[![Latest Release](https://img.shields.io/github/v/release/77ization/LLM-Payload-Sentinel?display_name=tag)](https://github.com/77ization/LLM-Payload-Sentinel/releases)
+[![MIT License](https://img.shields.io/github/license/77ization/LLM-Payload-Sentinel)](https://github.com/77ization/LLM-Payload-Sentinel/blob/main/LICENSE)
+[![Python](https://img.shields.io/badge/python-3.9%2B-blue)](https://github.com/77ization/LLM-Payload-Sentinel)
 
-**Latest release:** [v0.1.0](https://github.com/dvadcatpatassistent-dev/LLM-Payload-Sentinel/releases/tag/v0.1.0)
+**Latest release:** [v0.1.0](https://github.com/77ization/LLM-Payload-Sentinel/releases/tag/v0.1.0)
 
 LLM-Payload-Sentinel is a zero-dependency, production-ready Python middleware utility that secures LLM ingress paths by validating and sanitizing user payloads before they reach your model pipeline.
 
@@ -99,7 +99,7 @@ LLM-Payload-Sentinel/
 ## Installation
 
 ```bash
-git clone https://github.com/dvadcatpatassistent-dev/LLM-Payload-Sentinel.git
+git clone https://github.com/77ization/LLM-Payload-Sentinel.git
 cd LLM-Payload-Sentinel
 python -m pip install .
 ```
@@ -285,3 +285,4 @@ python -m twine check dist/*
 ## License
 
 MIT. See [`LICENSE`](LICENSE).
+

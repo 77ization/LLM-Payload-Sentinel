@@ -1,4 +1,4 @@
-# Security Policy
+﻿# Security Policy
 
 `LLM-Payload-Sentinel` is a security-focused library. Responsible disclosure is required for potential vulnerabilities.
 
@@ -15,8 +15,8 @@ Do not open public issues for suspected vulnerabilities.
 
 Preferred channels:
 
-1. GitHub Security Advisory: `https://github.com/dvadcatpatassistent-dev/LLM-Payload-Sentinel/security/advisories/new`
-2. Email: `dvadcatpatassistent@gmail.com`
+1. GitHub Security Advisory: `https://github.com/77ization/LLM-Payload-Sentinel/security/advisories/new`
+2. Email: `bond777ization@gmail.com`
 
 Include:
 
@@ -35,3 +35,4 @@ Include:
 ## Safe Harbor
 
 Good-faith security research that avoids disruption, privacy violations, and unauthorized data access is treated as authorized.
+

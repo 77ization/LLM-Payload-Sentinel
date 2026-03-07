@@ -1,4 +1,4 @@
-[build-system]
+﻿[build-system]
 requires = ["setuptools>=69", "wheel"]
 build-backend = "setuptools.build_meta"
 
@@ -36,9 +36,9 @@ classifiers = [
 dependencies = []
 
 [project.urls]
-Homepage = "https://github.com/dvadcatpatassistent-dev/LLM-Payload-Sentinel"
-Repository = "https://github.com/dvadcatpatassistent-dev/LLM-Payload-Sentinel"
-Issues = "https://github.com/dvadcatpatassistent-dev/LLM-Payload-Sentinel/issues"
+Homepage = "https://github.com/77ization/LLM-Payload-Sentinel"
+Repository = "https://github.com/77ization/LLM-Payload-Sentinel"
+Issues = "https://github.com/77ization/LLM-Payload-Sentinel/issues"
 
 [project.scripts]
 llm-payload-sentinel = "llm_payload_sentinel.cli:main"
@@ -54,3 +54,4 @@ python_version = "3.9"
 strict = true
 warn_unreachable = true
 show_error_codes = true
+

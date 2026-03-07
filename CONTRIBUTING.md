@@ -1,10 +1,10 @@
-# Contributing to LLM-Payload-Sentinel
+﻿# Contributing to LLM-Payload-Sentinel
 
 This project is security-critical infrastructure. Contributions are welcome and must meet strict quality and security standards.
 
 ## Governance and Ownership
 
-- Sole owner and final decision authority: `@dvadcatpatassistent-dev`
+- Sole owner and final decision authority: `@77ization`
 - All merges, release decisions, and governance changes require owner approval.
 - `CODEOWNERS` enforcement is authoritative for protected branches.
 
@@ -35,9 +35,10 @@ python -m twine check dist/*
 
 ## Review and Merge Policy
 
-- Approval and merge are controlled exclusively by `@dvadcatpatassistent-dev`.
+- Approval and merge are controlled exclusively by `@77ization`.
 - External approvals are advisory.
 
 ## License
 
 By contributing, you agree your contributions are released under the MIT License.
+

@@ -1,4 +1,4 @@
-# Contributor Covenant Code of Conduct
+﻿# Contributor Covenant Code of Conduct
 
 ## Our Pledge
 
@@ -23,7 +23,7 @@ Examples of unacceptable behavior:
 
 ## Enforcement
 
-Report incidents to: `dvadcatpatassistent@gmail.com`.
+Report incidents to: `bond777ization@gmail.com`.
 
 All reports are reviewed and investigated promptly and fairly, with respect for reporter privacy.
 
@@ -31,3 +31,4 @@ All reports are reviewed and investigated promptly and fairly, with respect for 
 
 Adapted from the Contributor Covenant, version 2.1:
 `https://www.contributor-covenant.org/version/2/1/code_of_conduct.html`
+
