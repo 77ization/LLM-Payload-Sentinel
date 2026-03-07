@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security Vulnerability (Private)
+    url: https://github.com/dvadcatpatassistent-dev/LLM-Payload-Sentinel/security/advisories/new
+    about: Report security vulnerabilities privately via GitHub Security Advisories.
+  - name: Security Contact Email
+    url: mailto:dvadcatpatassistent@gmail.com?subject=LLM-Payload-Sentinel%20Security%20Report
+    about: If GitHub Advisory is unavailable, report directly via email.
+  - name: Documentation and Usage
+    url: https://github.com/dvadcatpatassistent-dev/LLM-Payload-Sentinel#readme
+    about: Read installation, configuration, and integration guidance.
+  - name: Code of Conduct
+    url: https://github.com/dvadcatpatassistent-dev/LLM-Payload-Sentinel/blob/main/CODE_OF_CONDUCT.md
+    about: Review community expectations before participating.

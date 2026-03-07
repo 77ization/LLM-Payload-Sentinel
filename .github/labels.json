@@ -1,0 +1,102 @@
+[
+  {
+    "name": "type: bug",
+    "color": "d73a4a",
+    "description": "A defect causing incorrect behavior."
+  },
+  {
+    "name": "type: enhancement",
+    "color": "a2eeef",
+    "description": "A new capability or improvement request."
+  },
+  {
+    "name": "type: security",
+    "color": "b60205",
+    "description": "Security-relevant issue or vulnerability concern."
+  },
+  {
+    "name": "status: needs-triage",
+    "color": "fbca04",
+    "description": "Awaiting maintainer triage."
+  },
+  {
+    "name": "status: in-progress",
+    "color": "0052cc",
+    "description": "Work is actively in progress."
+  },
+  {
+    "name": "status: blocked",
+    "color": "5319e7",
+    "description": "Blocked by an external dependency or decision."
+  },
+  {
+    "name": "status: ready-for-review",
+    "color": "0e8a16",
+    "description": "Ready for maintainer review."
+  },
+  {
+    "name": "priority: critical",
+    "color": "b60205",
+    "description": "Urgent issue with severe impact."
+  },
+  {
+    "name": "priority: high",
+    "color": "d93f0b",
+    "description": "High-impact item to address soon."
+  },
+  {
+    "name": "priority: medium",
+    "color": "fbca04",
+    "description": "Moderate-impact work item."
+  },
+  {
+    "name": "priority: low",
+    "color": "c2e0c6",
+    "description": "Low-impact improvement or maintenance."
+  },
+  {
+    "name": "area: validation",
+    "color": "1d76db",
+    "description": "Validation engine and boundary checks."
+  },
+  {
+    "name": "area: sanitization",
+    "color": "0e8a16",
+    "description": "Sanitization rules and payload cleaning."
+  },
+  {
+    "name": "area: middleware",
+    "color": "5319e7",
+    "description": "Middleware/decorator integration and behavior."
+  },
+  {
+    "name": "area: cli",
+    "color": "006b75",
+    "description": "CLI behavior and command-line UX."
+  },
+  {
+    "name": "area: docs",
+    "color": "0075ca",
+    "description": "Documentation updates and improvements."
+  },
+  {
+    "name": "area: ci",
+    "color": "bfdadc",
+    "description": "CI/CD workflows, automation, and release checks."
+  },
+  {
+    "name": "release: breaking-change",
+    "color": "b60205",
+    "description": "Change introduces backward incompatibility."
+  },
+  {
+    "name": "good first issue",
+    "color": "7057ff",
+    "description": "A good starting point for first-time contributors."
+  },
+  {
+    "name": "help wanted",
+    "color": "008672",
+    "description": "Maintainers welcome community contributions."
+  }
+]

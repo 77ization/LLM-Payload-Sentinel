@@ -1,0 +1,2 @@
+# Runtime dependencies
+# This project is intentionally zero-dependency.

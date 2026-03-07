@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-payload-sentinel"
+version = "0.1.0"
+description = "Zero-dependency payload validation and sanitization middleware for securing LLM applications."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+  { name = "LLM-Payload-Sentinel Maintainers" }
+]
+keywords = [
+  "llm",
+  "security",
+  "prompt-injection",
+  "middleware",
+  "sanitization",
+  "validation"
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Security",
+  "Topic :: Software Development :: Libraries"
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/dvadcatpatassistent-dev/LLM-Payload-Sentinel"
+Repository = "https://github.com/dvadcatpatassistent-dev/LLM-Payload-Sentinel"
+Issues = "https://github.com/dvadcatpatassistent-dev/LLM-Payload-Sentinel/issues"
+
+[project.scripts]
+llm-payload-sentinel = "llm_payload_sentinel.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.mypy]
+python_version = "3.9"
+strict = true
+warn_unreachable = true
+show_error_codes = true

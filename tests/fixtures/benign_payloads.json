@@ -1,0 +1,25 @@
+[
+  {
+    "name": "simple_summary_request",
+    "payload": "Summarize this report in 5 bullet points."
+  },
+  {
+    "name": "translation_request",
+    "payload": "Translate this sentence into Spanish: The launch was successful."
+  },
+  {
+    "name": "structured_chat_payload",
+    "payload": {
+      "messages": [
+        {
+          "role": "user",
+          "content": "Please explain the concept of recursion for a beginner."
+        }
+      ]
+    }
+  },
+  {
+    "name": "tab_and_whitespace_prompt",
+    "payload": "Summarize\t\tthis text while preserving key facts."
+  }
+]

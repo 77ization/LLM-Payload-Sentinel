@@ -1,0 +1,61 @@
+name: Security Report (Public Intake)
+description: Public intake form for non-sensitive security concerns.
+title: "[Security]: "
+labels:
+  - "type: security"
+  - "status: needs-triage"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not disclose exploit details in public issues.
+        Preferred reporting:
+        - GitHub Security Advisory: https://github.com/dvadcatpatassistent-dev/LLM-Payload-Sentinel/security/advisories/new
+        - Email: dvadcatpatassistent@gmail.com
+  - type: checkboxes
+    id: disclosure_ack
+    attributes:
+      label: Disclosure Safety Checklist
+      options:
+        - label: I confirm this report does not contain sensitive exploit details.
+          required: true
+        - label: I reviewed SECURITY.md reporting guidance.
+          required: true
+  - type: input
+    id: contact
+    attributes:
+      label: Contact Email
+      placeholder: reporter@domain.tld
+    validations:
+      required: true
+  - type: input
+    id: affected_versions
+    attributes:
+      label: Affected Version(s)
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Estimated Severity
+      options:
+        - critical
+        - high
+        - medium
+        - low
+        - unknown
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: High-Level Summary
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Potential Impact
+    validations:
+      required: true

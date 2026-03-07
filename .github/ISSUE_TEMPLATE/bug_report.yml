@@ -1,0 +1,72 @@
+name: Bug Report
+description: Report a reproducible defect in LLM-Payload-Sentinel.
+title: "[Bug]: "
+labels:
+  - "type: bug"
+  - "status: needs-triage"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting a bug. Please provide a minimal, reproducible report.
+  - type: checkboxes
+    id: preflight
+    attributes:
+      label: Preflight Checklist
+      options:
+        - label: I searched existing issues and did not find a duplicate.
+          required: true
+        - label: I can reproduce this on the latest released version.
+          required: true
+        - label: I included clear reproduction steps.
+          required: true
+  - type: input
+    id: summary
+    attributes:
+      label: Bug Summary
+      placeholder: Payload unexpectedly fails validation.
+    validations:
+      required: true
+  - type: textarea
+    id: current_behavior
+    attributes:
+      label: Current Behavior
+    validations:
+      required: true
+  - type: textarea
+    id: expected_behavior
+    attributes:
+      label: Expected Behavior
+    validations:
+      required: true
+  - type: textarea
+    id: steps_to_reproduce
+    attributes:
+      label: Steps To Reproduce
+      placeholder: |
+        1. Configure validator with ...
+        2. Pass payload ...
+        3. Observe ...
+    validations:
+      required: true
+  - type: input
+    id: package_version
+    attributes:
+      label: LLM-Payload-Sentinel Version
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: input
+    id: python_version
+    attributes:
+      label: Python Version
+      placeholder: 3.11.9
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Platform / OS
+      placeholder: Ubuntu 22.04, Windows 11, macOS 14
+    validations:
+      required: true

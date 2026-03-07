@@ -1,0 +1,55 @@
+name: Feature Request
+description: Propose a new capability or major improvement.
+title: "[Feature]: "
+labels:
+  - "type: enhancement"
+  - "status: needs-triage"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Describe the problem and the outcome you need.
+  - type: checkboxes
+    id: preflight
+    attributes:
+      label: Preflight Checklist
+      options:
+        - label: I searched existing issues and discussions.
+          required: true
+        - label: This request aligns with repository scope.
+          required: true
+        - label: I included at least one concrete use case.
+          required: true
+  - type: input
+    id: problem
+    attributes:
+      label: Problem Statement
+      placeholder: Need first-class support for custom rule packs.
+    validations:
+      required: true
+  - type: textarea
+    id: proposed_solution
+    attributes:
+      label: Proposed Solution
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance_criteria
+    attributes:
+      label: Acceptance Criteria
+      placeholder: |
+        - [ ] API accepts custom rules
+        - [ ] Validation added
+        - [ ] Docs/tests added
+    validations:
+      required: true
+  - type: dropdown
+    id: security_relevance
+    attributes:
+      label: Security Relevance
+      options:
+        - "yes"
+        - "no"
+        - unsure
+    validations:
+      required: true
