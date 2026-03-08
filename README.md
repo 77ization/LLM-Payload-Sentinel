@@ -1,4 +1,4 @@
-﻿# LLM-Payload-Sentinel
+# LLM-Payload-Sentinel
 
 [![Latest Release](https://img.shields.io/github/v/release/77ization/LLM-Payload-Sentinel?display_name=tag)](https://github.com/77ization/LLM-Payload-Sentinel/releases)
 [![MIT License](https://img.shields.io/github/license/77ization/LLM-Payload-Sentinel)](https://github.com/77ization/LLM-Payload-Sentinel/blob/main/LICENSE)

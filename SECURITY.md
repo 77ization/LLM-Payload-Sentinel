@@ -1,4 +1,4 @@
-﻿# Security Policy
+# Security Policy
 
 `LLM-Payload-Sentinel` is a security-focused library. Responsible disclosure is required for potential vulnerabilities.
 

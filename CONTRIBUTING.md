@@ -1,4 +1,4 @@
-﻿# Contributing to LLM-Payload-Sentinel
+# Contributing to LLM-Payload-Sentinel
 
 This project is security-critical infrastructure. Contributions are welcome and must meet strict quality and security standards.
 
